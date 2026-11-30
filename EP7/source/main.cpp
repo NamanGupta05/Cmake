@@ -5,7 +5,7 @@
 
 int main(){
 
-    auto value = ((10 <=> 20) > 0);
+    auto value = ((10 <= 20) > 0);
     std::cout<< std::boolalpha;
     std::cout << "Value of comparison: " << value << std::endl;
 
