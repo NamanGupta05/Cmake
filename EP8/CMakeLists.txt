@@ -16,4 +16,4 @@ include(src/stats/stats.cmake)
 
 #The executable target
 add_executable(rooster src/main.cpp)
-target_link_libraries(rooster PUBLIC libstats)
+target_link_libraries(rooster PUBLIC libstats) 
